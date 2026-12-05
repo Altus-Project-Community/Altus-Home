@@ -18,7 +18,7 @@ AltusOS is an Arch-based Linux distribution designed to offer the power, speed, 
 ### Minimum Requirements (UEFI)
 
 * **Architecture:** x86_64 with **UEFI** firmware
-* **RAM:** 500 MB minimum (2 GB recommended)
+* **RAM:** 700 MB minimum (2 GB recommended)
 * **Storage:** 4 GB available of disk space
 
 ---
