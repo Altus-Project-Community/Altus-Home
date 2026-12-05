@@ -42,3 +42,9 @@ Discord Server: https://discord.gg/2DwZWkmwNy
 
 Webpage: https://sites.google.com/view/the-altus-project/ (yes we are broke)
 
+### Made with love and hard work by:
+
+yosoyteo64: Branding, base switches, (Arch to Fedora to Arch again), and leader of the project + initial ideas.
+
+AUnixLarper: ISO creation, installer developer, tester, most of the ideas...
+
