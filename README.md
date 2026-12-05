@@ -8,7 +8,7 @@ AltusOS is an Arch-based Linux distribution designed to offer the power, speed, 
 
 ### Key Features
 
-* **Our own TUI installer (`altusinstall`):** Written from scratch in Rust. Fast, intuitive, and straight to the point to get your system up and running in minutes.
+* **Our own TUI installer (`altusinstall`, located on https://github.com/Altus-Project-Community/altusinstall):** Written from scratch in Rust. Fast, intuitive, and straight to the point to get your system up and running in minutes.
 * **Extremely lightweight:** A complete base installation with a graphical environment takes up **less than 4 GB** of disk space.
 * **Ready-to-use environment:** **LXQt** desktop paired with the **Ly** display manager and with minimal resource consumption.
 * **100% Arch-compatible:** Direct access to the official Arch repositories and ready-to-use tools (`base-devel` and `git`) so you can freely choose your favorite AUR manager (`paru` or `yay`).
@@ -19,7 +19,7 @@ AltusOS is an Arch-based Linux distribution designed to offer the power, speed, 
 
 * **Architecture:** x86_64 with **UEFI** firmware
 * **RAM:** 500 MB minimum (2 GB recommended)
-* **Storage:** 5 GB available of disk space
+* **Storage:** 4 GB available of disk space
 
 ---
 
