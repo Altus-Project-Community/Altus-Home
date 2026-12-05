@@ -8,7 +8,7 @@ AltusOS is an Arch-based Linux distribution designed to offer the power, speed, 
 
 ### Key Features
 
-* **Our own TUI installer (`altusinstall`, located on https://github.com/Altus-Project-Community/altusinstall):** Written from scratch in Rust. Fast, intuitive, and straight to the point to get your system up and running in minutes.
+* **Our own TUI installer ([`altusinstall`](https://github.com/Altus-Project-Community/altusinstall)):** Written from scratch in Rust. Fast, intuitive, and straight to the point to get your system up and running in minutes.
 * **Extremely lightweight:** A complete base installation with a graphical environment takes up **less than 4 GB** of disk space.
 * **Ready-to-use environment:** **LXQt** desktop paired with the **Ly** display manager and with minimal resource consumption.
 * **100% Arch-compatible:** Direct access to the official Arch repositories and ready-to-use tools (`base-devel` and `git`) so you can freely choose your favorite AUR manager (`paru` or `yay`).
@@ -25,7 +25,7 @@ AltusOS is an Arch-based Linux distribution designed to offer the power, speed, 
 
 ### Download and Installation
 
-1. Download the latest ISO from https://github.com/Altus-Project-Community/altus-iso Releases section and verify its integrity using `sha256sums.txt`.
+1. Download the latest ISO from [Releases](https://github.com/Altus-Project-Community/altus-iso/releases) and verify its integrity using `sha256sums.txt`.
 2. Burn the image to a USB drive using **Ventoy**, **Rufus**, or `dd`:
    ```bash
    sudo dd bs=4M if=AltusOS-*.iso of=/dev/sdX status=progress oflag=sync
