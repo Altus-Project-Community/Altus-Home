@@ -44,7 +44,7 @@ AltusOS is an Arch-based Linux distribution designed to offer the power, speed, 
 
 ### Made with love and hard work by:
 
-[yosoyteo64](https://github.com/yosoyteo67) Branding, base ideas, (Arch to Fedora to Arch again), website creator, and leader of the project.
+[yosoyteo64](https://github.com/yosoyteo67): Branding, base ideas, (Arch to Fedora to Arch again), website creator, and leader of the project.
 
-[AUnixLarper](https://github.com/aunixlarper):ISO creation, installer idea, tester, most of the ideas...
+[AUnixLarper](https://github.com/aunixlarper): ISO creation, installer idea, tester, most of the ideas...
 
