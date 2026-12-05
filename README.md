@@ -34,17 +34,17 @@ AltusOS is an Arch-based Linux distribution designed to offer the power, speed, 
 
 ### Social links
 
-AUnixLarper's YT: https://www.youtube.com/@aunixlarper
+[AUnixLarper's YT](https://www.youtube.com/@aunixlarper)
 
-yosoyteo64's YT: https://www.youtube.com/@yosoyteo64_official
+[yosoyteo64's YT](https://www.youtube.com/@yosoyteo64_official)
 
-Discord Server: https://discord.gg/2DwZWkmwNy
+[Discord Server](https://discord.gg/2DwZWkmwNy)
 
-Webpage: https://sites.google.com/view/the-altus-project/ (yes we are broke)
+[Webpage](https://sites.google.com/view/the-altus-project)
 
 ### Made with love and hard work by:
 
-yosoyteo64: Branding, base ideas, (Arch to Fedora to Arch again), website creator, and leader of the project.
+[yosoyteo64](https://github.com/yosoyteo67) Branding, base ideas, (Arch to Fedora to Arch again), website creator, and leader of the project.
 
-AUnixLarper: ISO creation, installer idea, tester, most of the ideas...
+[AUnixLarper](https://github.com/aunixlarper):ISO creation, installer idea, tester, most of the ideas...
 
