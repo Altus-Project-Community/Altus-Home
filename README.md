@@ -30,7 +30,7 @@ AltusOS is an Arch-based Linux distribution designed to offer the power, speed, 
    ```bash
    sudo dd bs=4M if=AltusOS-*.iso of=/dev/sdX status=progress oflag=sync
    ```
-3. Boot from the USB drive in **UEFI** mode: Connect to the internet with `nmtui` and lauch `altusinstall`. The installer will guide you until reboot time.
+3. Boot from the USB drive in **UEFI** mode: Connect to the internet with `nmtui` and launch `altusinstall`. The installer will guide you until reboot time.
 
 ### Social links
 
