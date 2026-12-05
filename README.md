@@ -35,6 +35,7 @@ AltusOS is an Arch-based Linux distribution designed to offer the power, speed, 
 ### Social links
 
 AUnixLarper's YT: https://www.youtube.com/@aunixlarper
+
 yosoyteo64's YT: https://www.youtube.com/@yosoyteo64_official
 
 Discord Server: https://discord.gg/2DwZWkmwNy
