@@ -1,0 +1,43 @@
+# AltusOS
+
+**Arch Linux taken to its ultimate simplicity.**
+
+AltusOS is an Arch-based Linux distribution designed to offer the power, speed, and *rolling-release* philosophy of the Arch ecosystem, while eliminating unnecessary complexity right from the start.
+
+---
+
+### Key Features
+
+* **Our own TUI installer (`altusinstall`):** Written from scratch in Rust. Fast, intuitive, and straight to the point to get your system up and running in minutes.
+* **Extremely lightweight:** A complete base installation with a graphical environment takes up **less than 4 GB** of disk space.
+* **Ready-to-use environment:** **LXQt** desktop paired with the **Ly** display manager and with minimal resource consumption.
+* **100% Arch-compatible:** Direct access to the official Arch repositories and ready-to-use tools (`base-devel` and `git`) so you can freely choose your favorite AUR manager (`paru` or `yay`).
+
+---
+
+### Minimum Requirements (UEFI)
+
+* **Architecture:** x86_64 with **UEFI** firmware
+* **RAM:** 500 MB minimum (2 GB recommended)
+* **Storage:** 5 GB available of disk space
+
+---
+
+### Download and Installation
+
+1. Download the latest ISO from https://github.com/Altus-Project-Community/altus-iso Releases section and verify its integrity using `sha256sums.txt`.
+2. Burn the image to a USB drive using **Ventoy**, **Rufus**, or `dd`:
+   ```bash
+   sudo dd bs=4M if=AltusOS-*.iso of=/dev/sdX status=progress oflag=sync
+   ```
+3. Boot from the USB drive in **UEFI** mode: Connect to the internet with `nmtui` and lauch `altusinstall`. The installer will guide you until reboot time.
+
+### Social links
+
+AUnixLarper's YT: https://www.youtube.com/@aunixlarper
+yosoyteo64's YT: https://www.youtube.com/@yosoyteo64_official
+
+Discord Server: https://discord.gg/2DwZWkmwNy
+
+Webpage: https://sites.google.com/view/the-altus-project/ (yes we are broke)
+
