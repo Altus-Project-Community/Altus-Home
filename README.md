@@ -44,7 +44,7 @@ Webpage: https://sites.google.com/view/the-altus-project/ (yes we are broke)
 
 ### Made with love and hard work by:
 
-yosoyteo64: Branding, base switches, (Arch to Fedora to Arch again), and leader of the project + initial ideas.
+yosoyteo64: Branding, base ideas, (Arch to Fedora to Arch again), website creator, and leader of the project.
 
-AUnixLarper: ISO creation, installer developer, tester, most of the ideas...
+AUnixLarper: ISO creation, installer idea, tester, most of the ideas...
 
