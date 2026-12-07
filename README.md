@@ -26,7 +26,7 @@ AltusOS is an Arch-based Linux distribution designed to offer the power, speed, 
 
 ### Download and Installation
 
-1. Download the latest ISO from [Releases](https://github.com/Altus-Project-Community/altus-iso/releases) and verify its integrity using `sha256sums.txt`.
+1. Download the latest ISO from [Releases](https://github.com/Altus-Project-Community/altus-iso/releases) and verify its SHA-256 checksum directly on the release page.
 2. Burn the image to a USB drive using **Ventoy**, **Rufus**, or `dd`:
    ```bash
    sudo dd bs=4M if=AltusOS-*.iso of=/dev/sdX status=progress oflag=sync
